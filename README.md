@@ -1,6 +1,6 @@
 <!-- 1. HERO BANNER: Upload your image from Downloads (e.g., Mondwest/NeueBit over the purple halftone) to this repo -->
 <p align="center">
-  <img src="./banner.png" width="100%" alt="Lalitha Vaddadi Banner" />
+  <img src="./banner.jpg" width="100%" alt="Lalitha Vaddadi Banner" />
 </p>
 
 <!-- 2. ANIMATED TAGLINE (Pixel font: Silkscreen, color: Neon Lilac) -->
