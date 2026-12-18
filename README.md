@@ -30,7 +30,7 @@ I'm an **AI Engineer** based in Bengaluru, India, interested in building intelli
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <!-- Core Languages via clean icons -->
 <p align="left">
@@ -52,7 +52,7 @@ I'm an **AI Engineer** based in Bengaluru, India, interested in building intelli
 
 ---
 
-### 📊 Live Telemetry
+### Live Telemetry
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Lalitha-Vaddadi&show_icons=true&theme=tokyonight&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&hide_border=true&bg_color=00000000&count_private=true" alt="GitHub Stats" />
@@ -65,10 +65,10 @@ I'm an **AI Engineer** based in Bengaluru, India, interested in building intelli
 
 ---
 
-### 💭 Random Dev Quote
+### Random Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=midnight-purple" alt="Dev quote" />
 </p>
 
-<p align="center"><i>⭐️ Crafted by <a href="https://github.com/Lalitha-Vaddadi">Lalitha-Vaddadi</a></i></p>
+<p align="center"><i>Crafted by <a href="https://github.com/Lalitha-Vaddadi">Lalitha-Vaddadi</a></i></p>
