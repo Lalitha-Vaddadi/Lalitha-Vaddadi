@@ -26,7 +26,7 @@ I'm an **AI Engineer** based in Bengaluru, India, interested in building intelli
 * **Built so far:** AI-powered document search at Honeywell, SupplyMesh (an AWS-based supply chain analytics platform), and embedded IoT systems.
 * **Exploring:** Panoptic segmentation for autonomous driving scenes, RAG, hybrid search, agentic AI, and scalable cloud architectures.
 * **Research:** Published work on ballistocardiography for cardiac and respiratory monitoring in sleep.
-* **Beyond code:** VP at NEURON AI Club, theatre, Bharatanatyam, and watercolour.
+* **Beyond code:** VP at Uni's AI Club, theatre, Bharatanatyam, and watercolour.
 
 ---
 
